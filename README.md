@@ -2,39 +2,40 @@
 
 ## Premium Guppy Breeding
 
-IkkyFarm adalah sebuah website portfolio sederhana yang
-mengangkat konsep brand ikan guppy.
+IkkyFarm merupakan portfolio website sederhana
+yang mengangkat konsep brand breeding dan budidaya
+ikan guppy.
 
-Website ini dibuat menggunakan HTML dan CSS sebagai media
-untuk memperkenalkan brand, koleksi ikan guppy, layanan,
-dan informasi kontak.
+Website ini dibuat menggunakan HTML dan CSS.
 
-## 🐠 Tentang IkkyFarm
+## Tentang IkkyFarm
 
-IkkyFarm bergerak di bidang breeding dan budidaya ikan guppy.
+IkkyFarm bergerak di bidang breeding dan budidaya
+ikan guppy.
 
-Fokus utama IkkyFarm adalah menyediakan ikan guppy yang sehat,
-memiliki warna menarik, dan dirawat dengan baik.
+Kami menyediakan berbagai jenis ikan guppy dengan
+memperhatikan kesehatan, warna, dan kualitas ikan.
 
-## ✨ Fitur Website
+## Fitur Website
 
 - Home
-- About IkkyFarm
+- Tentang IkkyFarm
 - Koleksi Ikan Guppy
+- Daftar Harga
 - Keunggulan IkkyFarm
 - Layanan
 - Kontak
-- Responsive Design
 
-## 💻 Teknologi
+## Teknologi
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - Visual Studio Code
 - Git
 - GitHub
+- GitHub Pages
 
-## 📁 Struktur Project
+## Struktur Project
 
 ```text
 IkkyFarm/

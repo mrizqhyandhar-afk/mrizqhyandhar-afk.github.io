@@ -1,7 +1,3 @@
-/* =========================
-   RESET
-========================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -20,14 +16,14 @@ body {
 }
 
 
-/* =========================
-   NAVBAR
-========================= */
+/* NAVBAR */
 
 header {
     background: #06283d;
+
     position: sticky;
     top: 0;
+
     z-index: 1000;
 }
 
@@ -35,16 +31,18 @@ header {
     max-width: 1100px;
     margin: auto;
 
+    padding: 20px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    padding: 20px;
 }
 
 .logo {
     color: white;
+
     font-size: 24px;
+
     font-weight: bold;
 }
 
@@ -52,12 +50,15 @@ header {
     list-style: none;
 
     display: flex;
+
     gap: 25px;
 }
 
 .nav-menu a {
     color: white;
+
     text-decoration: none;
+
     font-weight: bold;
 
     transition: 0.3s;
@@ -68,14 +69,13 @@ header {
 }
 
 
-/* =========================
-   HERO
-========================= */
+/* HERO */
 
 .hero {
     min-height: 90vh;
 
     display: flex;
+
     align-items: center;
     justify-content: center;
 
@@ -85,25 +85,30 @@ header {
 
     background:
         linear-gradient(
-            rgba(6, 40, 61, 0.85),
-            rgba(19, 78, 94, 0.85)
+            rgba(6, 40, 61, 0.9),
+            rgba(19, 78, 94, 0.9)
         );
 }
 
 .hero-content {
     max-width: 800px;
+
     color: white;
 }
 
 .small-title {
     color: #47b5ff;
+
     font-weight: bold;
+
     letter-spacing: 3px;
+
     margin-bottom: 15px;
 }
 
 .hero h1 {
     font-size: 55px;
+
     margin-bottom: 20px;
 }
 
@@ -113,6 +118,7 @@ header {
 
 .hero p {
     font-size: 18px;
+
     margin-bottom: 30px;
 }
 
@@ -122,6 +128,7 @@ header {
     padding: 13px 30px;
 
     background: #47b5ff;
+
     color: white;
 
     text-decoration: none;
@@ -138,9 +145,7 @@ header {
 }
 
 
-/* =========================
-   SECTION
-========================= */
+/* SECTION */
 
 section {
     padding: 90px 20px;
@@ -148,33 +153,38 @@ section {
 
 .section-title {
     text-align: center;
+
     margin-bottom: 50px;
 }
 
 .section-title p {
     color: #1363df;
+
     font-weight: bold;
+
     letter-spacing: 2px;
 }
 
 .section-title h2 {
     font-size: 35px;
+
     margin-top: 5px;
 }
 
 
-/* =========================
-   ABOUT
-========================= */
+/* ABOUT */
 
 .about {
     max-width: 1100px;
+
     margin: auto;
 }
 
 .about-content {
     display: flex;
+
     gap: 50px;
+
     align-items: center;
 }
 
@@ -184,6 +194,7 @@ section {
 
 .about-text h3 {
     font-size: 28px;
+
     margin-bottom: 20px;
 }
 
@@ -202,11 +213,13 @@ section {
 
     border-radius: 20px;
 
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .about-card .icon {
     font-size: 80px;
+
     margin-bottom: 15px;
 }
 
@@ -215,9 +228,7 @@ section {
 }
 
 
-/* =========================
-   GUPPY
-========================= */
+/* GUPPY */
 
 .guppy {
     background: #eaf8ff;
@@ -225,6 +236,7 @@ section {
 
 .guppy-container {
     max-width: 1100px;
+
     margin: auto;
 
     display: grid;
@@ -245,7 +257,7 @@ section {
     border-radius: 20px;
 
     box-shadow:
-        0 10px 25px rgba(0,0,0,0.08);
+        0 10px 25px rgba(0, 0, 0, 0.08);
 
     transition: 0.3s;
 }
@@ -256,6 +268,7 @@ section {
 
 .fish-image {
     font-size: 70px;
+
     margin-bottom: 20px;
 }
 
@@ -265,17 +278,18 @@ section {
 
 .guppy-card h4 {
     color: #1363df;
+
     font-size: 20px;
+
     margin-top: 15px;
 }
 
 
-/* =========================
-   ADVANTAGES
-========================= */
+/* ADVANTAGES */
 
 .advantages {
     max-width: 1100px;
+
     margin: auto;
 }
 
@@ -298,11 +312,12 @@ section {
     border-radius: 20px;
 
     box-shadow:
-        0 10px 25px rgba(0,0,0,0.08);
+        0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .advantage-card div {
     font-size: 50px;
+
     margin-bottom: 15px;
 }
 
@@ -311,9 +326,7 @@ section {
 }
 
 
-/* =========================
-   SERVICE
-========================= */
+/* SERVICE */
 
 .service {
     background: #eaf8ff;
@@ -321,6 +334,7 @@ section {
 
 .service-container {
     max-width: 1100px;
+
     margin: auto;
 
     display: grid;
@@ -339,7 +353,7 @@ section {
     border-radius: 20px;
 
     box-shadow:
-        0 10px 25px rgba(0,0,0,0.08);
+        0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .service-card h3 {
@@ -347,12 +361,11 @@ section {
 }
 
 
-/* =========================
-   CONTACT
-========================= */
+/* CONTACT */
 
 .contact {
     max-width: 900px;
+
     margin: auto;
 }
 
@@ -366,7 +379,7 @@ section {
     border-radius: 20px;
 
     box-shadow:
-        0 10px 30px rgba(0,0,0,0.08);
+        0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .contact-info {
@@ -378,9 +391,7 @@ section {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
     text-align: center;
@@ -394,18 +405,18 @@ footer {
 
 footer h3 {
     font-size: 25px;
+
     margin-bottom: 5px;
 }
 
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* RESPONSIVE */
 
 @media (max-width: 800px) {
 
     .nav-menu {
         gap: 10px;
+
         font-size: 13px;
     }
 
@@ -433,11 +444,13 @@ footer h3 {
 
     .navbar {
         flex-direction: column;
+
         gap: 15px;
     }
 
     .nav-menu {
         flex-wrap: wrap;
+
         justify-content: center;
     }
 
